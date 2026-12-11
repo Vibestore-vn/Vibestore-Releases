@@ -94,6 +94,8 @@ Vibestore. Phiên bản Java phải đáp ứng yêu cầu của phần mềm m�
 
 ### Báo lỗi hoặc góp ý
 
+Quản trị viên dùng `/vb baocao` trong game để xem số lỗi cơ sở dữ liệu, I/O và lỗi nội bộ. Gửi báo cáo qua kết nối đã ghép chỉ chuyển số lượng và thời điểm. Website quản trị cần hỗ trợ nhận các số liệu này. Với lỗi cần chia sẻ công khai hoặc góp ý tính năng, dùng GitHub Issues.
+
 Chọn mẫu phù hợp trong [GitHub Issues](https://github.com/Vibestore-vn/Vibestore-Releases/issues/new/choose). Báo lỗi nên ghi
 phiên bản Vibestore, nền tảng, phiên bản Minecraft/Java, bước tái hiện và đoạn log liên quan đã ẩn dữ liệu nhạy cảm.
 Issues là công khai. Giữ riêng mật khẩu, token, khoá đối tác, mã thẻ và tệp cấu hình chứa các giá trị đó.

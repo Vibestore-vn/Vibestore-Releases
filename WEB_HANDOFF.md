@@ -32,6 +32,7 @@ Tài liệu này dùng để dựng trang giới thiệu và trang tải ở b�
 1. Đọc bản phát hành ổn định của kho `Vibestore-vn/Vibestore-Releases`. Bỏ qua draft và prerelease. Khi kho chưa có bản ổn định, hiện trạng thái chờ phát hành.
 2. Dùng ba nút tải có nhãn nền tảng. Bukkit, Spigot, Paper và Folia dùng `Vibestore-<version>.jar`. Velocity dùng `Vibestore-<version>-velocity.jar`. BungeeCord dùng `Vibestore-<version>-bungeecord.jar`.
 3. Đặt liên kết `.sha256`, `.integrity` và `.integrity.sig` cạnh đúng JAR. Dùng khóa công khai từ kho phát hành để kiểm chữ ký Ed25519, tên file, kích thước và SHA-256. Nếu website có ô kiểm tra JAR, trình duyệt chỉ cần gửi SHA-256.
+   Manifest Vibestore bắt đầu bằng `VIBESTORE-RELEASE-V1`, sau đó là các dòng `artifact=`, `size=` và `sha256=`. Chữ ký áp dụng cho toàn bộ byte của manifest.
 4. Lấy ảnh, biểu tượng và địa chỉ hỗ trợ từ bộ nội dung của website mới. Cập nhật liên kết trang riêng tư và điều khoản theo nơi triển khai.
 
 ## Chuyển dịch vụ quản trị
