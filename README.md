@@ -1,31 +1,33 @@
 # Vibestore — bản phát hành
 
 **Vibestore** nhận nạp thẻ cào và chuyển khoản ngay trong Minecraft, tự đối soát giao dịch, phát thưởng và lưu lịch sử.
-Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.vn/minecraft) để theo dõi người chơi và chỉnh bot Discord.
+Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.vn/minecraft) để theo dõi người chơi và quản lý cài đặt nạp.
 
 Tác giả **SANG0023**. Dòng phát hành Vibestore bắt đầu từ **1.0.0**.
 
-[Tải bản chính thức](https://github.com/Vibestore-vn/Vibestore-Releases/releases/latest) ·
+[Tải Vibestore 1.0.0 Preview 1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0-preview.1) ·
 [Chọn JAR theo nền tảng](#chọn-jar-theo-nền-tảng) ·
 [Thiết lập lần đầu](#thiết-lập-lần-đầu) ·
 [Báo lỗi hoặc góp ý](#báo-lỗi-hoặc-góp-ý)
+
+**Preview 1** cài thủ công và hỗ trợ ghép máy chủ trên vibestore.vn. Kênh tự cập nhật dành cho bản ổn định. PayOS Minecraft và gói bot Discord trả phí trên vibestore.vn đang chuẩn bị.
 
 ## Tính năng
 
 | Nhóm | Dùng được gì |
 | --- | --- |
-| **Nạp thẻ cào** | `/napthe` mở màn hình nạp. Hỗ trợ Viettel, Vinaphone, Mobifone, Garena, Zing và Vcoin. Chủ máy chọn mệnh giá, nhà mạng và có thể bật sandbox để thử. |
-| **Nạp chuyển khoản** | `/napbank gui` hoặc `/napbank <số tiền>` tạo mã QR qua SePay, ThueAPIBank hoặc PayOS. `/napbank clear` huỷ đơn đang chờ. PayOS cần máy chủ quản trị có hỗ trợ PayOS. |
+| **Nạp thẻ cào** | `/napthe` mở màn hình nạp. Hỗ trợ Viettel, Vinaphone, Mobifone, Garena, Zing và Vcoin. Chủ máy chọn mệnh giá, nhà mạng và có thể dùng VibeStore Shop API với khóa CARD. Chế độ sandbox dành cho cổng thẻ hỗ trợ thử nghiệm. |
+| **Nạp chuyển khoản** | `/napbank gui` hoặc `/napbank <số tiền>` tạo mã QR qua SePay, ThueAPIBank hoặc PayOS. `/napbank clear` huỷ đơn đang chờ. PayOS cần dịch vụ quản trị tương thích và chưa mở trên vibestore.vn. |
 | **GUI cho Java và Bedrock** | Menu rương cho máy chủ cũ. Java Dialog trên Paper 1.21.7+ với client Java 1.21.6+, Bedrock Form qua Geyser/Floodgate. Chủ máy chỉnh chữ và bố cục, hoặc dùng menu DeluxeMenus. |
 | **Phần thưởng và khuyến mãi** | Tỷ lệ nạp riêng theo thẻ và chuyển khoản, thưởng theo số tiền, nạp lần đầu, mốc tích luỹ, khuyến mãi theo ngày/giờ. |
 | **Lịch sử, bảng top và điểm nạp** | `/lichsu` xem lịch sử cá nhân. `/topnap` xem ngày, tuần, tháng, năm hoặc toàn thời gian. Quản trị tra cứu bằng `/vb lichsu`, xuất CSV bằng `/vb xuat`, đặt điểm nạp hoặc bảng top trong thế giới. Có PlaceholderAPI cho scoreboard và hologram. |
 | **Lưu dữ liệu** | SQLite mặc định cho một máy. MySQL/MariaDB để chia sẻ lịch sử, tổng nạp và bảng top giữa nhiều máy. Một giao dịch đã xử lý chỉ được phát thưởng một lần. |
 | **Thông báo Discord** | Webhook gửi thông báo giao dịch, có thể chọn sự kiện và tùy chỉnh embed. Có tùy chọn [bot Discord riêng](#bot-discord-riêng). |
-| **Cấu hình và cập nhật** | `/vb status` xem trạng thái, `/vb reload` đọc lại cấu hình, `/vb connect` ghép máy chủ với vibestore.vn để quản lý bot Discord. Plugin tự bổ sung trường cấu hình còn thiếu và kiểm chữ ký trước khi đặt sẵn bản cập nhật. |
+| **Cấu hình và cập nhật** | `/vb status` xem trạng thái, `/vb reload` đọc lại cấu hình, `/vb connect` ghép máy chủ với vibestore.vn để xem trạng thái và quản lý cài đặt. Plugin tự bổ sung trường cấu hình còn thiếu và kiểm chữ ký trước khi đặt sẵn bản cập nhật. |
 
 ## Bot Discord riêng
 
-Ghép máy chủ bằng `/vb connect`, cài token bot trong `secrets.yml` và chọn kênh hoặc mẫu tin trên [VibeStore Minecraft](https://vibestore.vn/minecraft).
+Bot nhúng cần gói Discord được dịch vụ quản trị cấp cho máy chủ. Khi gói hoạt động, chủ máy có thể cấu hình token, kênh và mẫu tin.
 
 - `/server`, `/tps`, `/motd`, `/players`, `/player <name>` và `/help` để xem trạng thái và người chơi online.
 - Bật từng chiều chat, chọn kênh, sửa mẫu hiện trong game, thông báo vào/ra/chết, bật/tắt máy chủ và nạp thành công. `/say <message>` chuyển tin vào game từ kênh chat cho thành viên đã liên kết.
@@ -36,27 +38,26 @@ Kiểm tra bot trong Minecraft bằng `/vb discord status`. Nếu chỉ cần th
 
 ## Chọn JAR theo nền tảng
 
-Mở [Releases](https://github.com/Vibestore-vn/Vibestore-Releases/releases) và chọn JAR theo nền tảng.
+Chọn một JAR trong [Vibestore 1.0.0 Preview 1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0-preview.1) theo nền tảng.
 
-| Nền tảng | Tên JAR | Nơi cài | Trạng thái |
+| Nền tảng | Tải JAR | Nơi cài | Kiểm thử |
 | --- | --- | --- | --- |
-| CraftBukkit / Spigot / Paper / Folia | `Vibestore-X.Y.Z.jar` | `plugins/` của máy chủ Minecraft chạy Vibestore. | JAR cài trên máy chủ Minecraft. |
-| Velocity | `Vibestore-X.Y.Z-velocity.jar` | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
-| BungeeCord | `Vibestore-X.Y.Z-bungeecord.jar` | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
+| CraftBukkit / Spigot / Paper / Folia | [`Vibestore-1.0.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.1/Vibestore-1.0.0.jar) | `plugins/` của máy chủ Minecraft chạy Vibestore. | Smoke trên Paper 1.8.8–26.x và Folia. |
+| Velocity | [`Vibestore-1.0.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.1/Vibestore-1.0.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
+| BungeeCord | [`Vibestore-1.0.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.1/Vibestore-1.0.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
 
-Từ bản đầu tiên có proxy, **cả ba JAR phát hành cùng phiên bản và cùng tag**. Mỗi JAR đi kèm SHA-256 và chữ ký
-riêng. Công bố bản phát hành sau khi cả ba bộ file đã tải lên và đối chiếu. Giữ tên JAR Bukkit để máy chủ cũ tiếp tục
-nhận đúng file qua trình tự cập nhật hiện có.
+**Cả ba JAR phát hành cùng phiên bản và cùng tag.** Mỗi JAR đi kèm SHA-256 và chữ ký riêng trong phần **Assets**.
 
 ### Thiết lập lần đầu
 
 1. Tải JAR cho máy chủ Minecraft, [xác minh file](#kiểm-tra-file-tải-về), rồi chép vào `plugins/`. Bật máy chủ để
    Vibestore tạo thư mục `plugins/Vibestore/`.
-2. Chọn phương thức nạp. Với thẻ cào, điền `card.partner_id` và `card.partner_key` trong `secrets.yml`.
-   Với SePay hoặc ThueAPIBank, cài ngân hàng trong `config.yml` mục `banking` và khoá cổng trong `secrets.yml`. PayOS tiếp tục dùng được với dịch vụ tương thích đã cấu hình riêng.
+2. Chọn phương thức nạp. Gạch thẻ VibeStore dùng `card_provider: vibestore` và `sandbox: false` trong `config.yml`. Điền Partner ID và khóa CARD vào mục `vibestore_shop` trong `secrets.yml`. Với tích hợp thẻ cũ, dùng mục `card`.
+   Với SePay hoặc ThueAPIBank, cài cổng ở mục `banking` và lưu khóa trong `secrets.yml`.
 3. Đặt phần thưởng trong `rewards.yml`. Dùng `/vb thuong xem <số tiền>` để xem trước các lệnh thưởng, rồi gõ
    `/vb reload` sau khi lưu cấu hình.
 4. Gõ `/vb status`. Thử `/napthe` và `/napbank gui` bằng tài khoản người chơi để xem giao diện đã mở đúng.
+5. Dùng `/vb connect` để ghép máy chủ với [VibeStore Minecraft](https://vibestore.vn/minecraft). Mở **Gạch thẻ VibeStore** trong cài đặt từng máy chủ để sao chép mẫu YAML hoặc tạo URL callback HTTPS.
 
 | File cấu hình | Dùng để làm gì |
 | --- | --- |
