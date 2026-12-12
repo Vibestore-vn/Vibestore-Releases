@@ -37,6 +37,8 @@ Tài liệu này dùng để dựng trang giới thiệu và trang tải ở b�
 
 ## Chuyển dịch vụ quản trị
 
+Địa chỉ mặc định của Vibestore 1.0.0 là https://vibestore.vn. Trang `/minecraft` quản lý ghép nối, heartbeat và cấu hình bot Discord. Trang `/admin/minecraft` dành cho quản trị viên web có quyền xem Discord. Token bot nằm trong `secrets.yml` trên máy chủ Minecraft. Tích hợp PayOS cần backend riêng có hỗ trợ luồng thanh toán tương ứng.
+
 Trang giới thiệu và trang tải chỉ cần dữ liệu phát hành công khai. Nếu triển khai cả việc ghép máy chủ, chỉnh cấu hình từ web, PayOS hoặc bot Discord, triển khai API tương thích với plugin và đặt địa chỉ HTTPS mới trong `config.yml` mục `ebot.api-url`. Máy chủ dùng bố cục tệp rời đặt `api-url` trong `ebot.yml`.
 
 - Tiếp tục bảo toàn hợp đồng các endpoint ghép máy chủ, heartbeat có chữ ký, lấy cấu hình và PayOS dưới `/api/v1/minecraft/plugin`. Ghép lại bằng `/vb connect` nếu môi trường mới dùng kho thông tin ghép nối riêng.
