@@ -5,12 +5,12 @@ Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.v
 
 Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng phát hành PluginNap bắt đầu từ **1.0.0**.
 
-[Tải PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) ·
+[Tải PluginNap 1.0.1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.1) ·
 [Chọn JAR theo nền tảng](#chọn-jar-theo-nền-tảng) ·
 [Thiết lập lần đầu](#thiết-lập-lần-đầu) ·
 [Báo lỗi hoặc góp ý](#báo-lỗi-hoặc-góp-ý)
 
-**PluginNap 1.0.0** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Thanh toán của từng máy chủ. Gói bot Discord đang chờ mở bán.
+**PluginNap 1.0.1** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Thanh toán của từng máy chủ. Gói bot Discord đang chờ mở bán.
 
 ## Tính năng
 
@@ -24,6 +24,13 @@ Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng ph
 | **Lưu dữ liệu** | SQLite mặc định cho một máy. MySQL/MariaDB để chia sẻ lịch sử, tổng nạp và bảng top giữa nhiều máy. Một giao dịch đã xử lý chỉ được phát thưởng một lần. |
 | **Thông báo Discord** | Webhook gửi thông báo giao dịch, có thể chọn sự kiện và tùy chỉnh embed. Có tùy chọn [bot Discord riêng](#bot-discord-riêng). |
 | **Cấu hình và cập nhật** | `/vb status` xem trạng thái, `/vb reload` đọc lại cấu hình, `/vb connect` ghép máy chủ với vibestore.vn để xem trạng thái và quản lý cài đặt. Plugin tự bổ sung trường cấu hình còn thiếu và kiểm chữ ký trước khi đặt sẵn bản cập nhật. |
+
+## Quản lý Minecraft trên web
+
+- Chủ máy gõ `/vb connect` một lần và xác nhận ở [trang Minecraft](https://vibestore.vn/minecraft). Web và game báo khi kết nối. Trạng thái thay đổi khi plugin gửi báo cáo mới. Mỗi máy có một liên kết riêng.
+- Ở **Thanh toán**, bật nạp thẻ, chọn nhà mạng, mệnh giá và cổng ngân hàng. Gợi ý IP hoặc tên miền lấy từ khai báo của máy chủ và `public-domain`. IP gọi ra có thể khác địa chỉ nhận kết nối. Chỉ dùng callback nếu có HTTPS, PayOS vẫn cần xác minh DNS.
+- Ở **Tổng quan**, gửi cấu hình cơ sở dữ liệu đến plugin qua gói mã hóa. Sao lưu trước, chờ plugin xác nhận rồi khởi động lại. Giữ riêng `storage-web.yml` như `secrets.yml`. Cấu hình web ưu tiên hơn cấu hình thủ công. Máy đang dùng SQL cần giữ nguyên mã máy chủ và không đổi về SQLite trên web.
+- Có thể cho người chơi xem trạng thái tại [trang thành viên](https://vibestore.vn/minecraft/member) mà không cấp quyền quản trị. Ví dụ với LuckPerms, chạy `/lp user TenNguoiChoi permission set vibestore.web.view true`. Người chơi gõ `/vbweb` trên máy online-mode rồi xác nhận tài khoản VibeStore trong 5 phút. Dùng `/vbweb unlink` để gỡ. Khi thoát game hoặc mất quyền, báo cáo kế tiếp thu hồi quyền xem. Máy backend offline-mode sau proxy chưa hỗ trợ liên kết thành viên.
 
 ## Bot Discord riêng
 
@@ -42,15 +49,17 @@ Kiểm tra bot trong Minecraft bằng `/vb discord status`. Nếu chỉ cần th
 
 ## Chọn JAR theo nền tảng
 
-**Nâng cấp từ Vibestore 1.0.0** — Sao lưu dữ liệu, tắt máy chủ và gỡ JAR cũ. Giữ thư mục `plugins/Vibestore/` để PluginNap chuyển dữ liệu khi khởi động. Cần thay JAR thủ công vì hai bản cùng phiên bản. Trên mạng proxy, thay cả JAR ở máy nhận nạp và JAR tương ứng ở proxy.
+**Nâng cấp từ PluginNap 1.0.0** — Sao lưu, tắt máy và thay đúng JAR của từng nền tảng. Giữ nguyên thư mục dữ liệu riêng của từng máy. Không cần ghép lại nếu đã kết nối với VibeStore.
 
-Chọn một JAR trong [PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) theo nền tảng.
+**Nâng cấp từ Vibestore 1.0.0** — Sao lưu dữ liệu, tắt máy chủ và gỡ JAR cũ. Giữ thư mục `plugins/Vibestore/` để PluginNap chuyển dữ liệu khi khởi động. Thay JAR thủ công khi đổi tên plugin. Trên mạng proxy, thay cả JAR ở máy nhận nạp và JAR tương ứng ở proxy.
+
+Chọn một JAR trong [PluginNap 1.0.1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.1) theo nền tảng.
 
 | Nền tảng | Tải JAR | Nơi cài | Kiểm thử |
 | --- | --- | --- | --- |
-| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.0.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
-| Velocity | [`PluginNap-1.0.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
-| BungeeCord | [`PluginNap-1.0.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
+| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.0.1.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.1/PluginNap-1.0.1.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
+| Velocity | [`PluginNap-1.0.1-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.1/PluginNap-1.0.1-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
+| BungeeCord | [`PluginNap-1.0.1-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.1/PluginNap-1.0.1-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
 
 **Cả ba JAR phát hành cùng phiên bản và cùng tag.** Mỗi JAR đi kèm SHA-256 và chữ ký riêng trong phần **Assets**.
 
