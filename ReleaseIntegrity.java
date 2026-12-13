@@ -83,7 +83,7 @@ final class ReleaseIntegrity {
 
     private static byte[] manifest(Path jar, String hash) throws IOException {
         String name = jar.getFileName().toString();
-        if (!name.matches("Vibestore-[0-9][A-Za-z0-9.+-]*\\.jar")) {
+        if (!name.matches("(?:PluginNap|Vibestore)-[0-9][A-Za-z0-9.+-]*\\.jar")) {
             throw new IOException("Invalid Vibestore release filename");
         }
         String text = "VIBESTORE-RELEASE-V1\nartifact=" + name + "\nsize=" + Files.size(jar) + "\nsha256=" + hash + "\n";

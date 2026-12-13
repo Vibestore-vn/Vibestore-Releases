@@ -1,4 +1,4 @@
-name: Báo lỗi Vibestore
+name: Báo lỗi PluginNap
 description: Gửi lỗi plugin, GUI, cổng nạp hoặc JAR phát hành.
 title: "[Lỗi]: "
 body:
@@ -8,7 +8,7 @@ body:
   - type: input
     id: vibestore_version
     attributes:
-      label: Phiên bản Vibestore
+      label: Phiên bản PluginNap
       description: Lấy từ /vb status hoặc tên JAR đã cài.
       placeholder: "X.Y.Z"
     validations:
