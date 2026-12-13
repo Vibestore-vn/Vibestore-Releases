@@ -23,7 +23,7 @@ Tài liệu này dùng để dựng trang giới thiệu và trang tải ở b�
 | Discord | Webhook tùy chỉnh. Bot Discord riêng, liên kết tài khoản và đồng bộ quyền cần cấu hình dịch vụ quản trị. |
 | Proxy | Bản riêng cho Velocity và BungeeCord. Gõ `/napthe` để chuyển tới máy nạp đã chọn. |
 
-**Nút tải** — [PluginNap 1.0.0 Preview 2](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0-preview.2) · [Tất cả bản phát hành](https://github.com/Vibestore-vn/Vibestore-Releases/releases)
+**Nút tải** — [PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) · [Tất cả bản phát hành](https://github.com/Vibestore-vn/Vibestore-Releases/releases)
 
 **Nút hỗ trợ** — [Báo lỗi hoặc góp ý](https://github.com/Vibestore-vn/Vibestore-Releases/issues/new/choose)
 

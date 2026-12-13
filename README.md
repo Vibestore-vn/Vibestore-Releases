@@ -5,12 +5,12 @@ Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.v
 
 Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng phát hành PluginNap bắt đầu từ **1.0.0**.
 
-[Tải PluginNap 1.0.0 Preview 2](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0-preview.2) ·
+[Tải PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) ·
 [Chọn JAR theo nền tảng](#chọn-jar-theo-nền-tảng) ·
 [Thiết lập lần đầu](#thiết-lập-lần-đầu) ·
 [Báo lỗi hoặc góp ý](#báo-lỗi-hoặc-góp-ý)
 
-**Preview 2** cài thủ công và hỗ trợ ghép máy chủ trên vibestore.vn. Kênh tự cập nhật dành cho bản ổn định. Thiết lập PayOS trong mục Thanh toán của từng máy chủ. Gói bot Discord đang chờ mở bán.
+**PluginNap 1.0.0** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Thanh toán của từng máy chủ. Gói bot Discord đang chờ mở bán.
 
 ## Tính năng
 
@@ -44,13 +44,13 @@ Kiểm tra bot trong Minecraft bằng `/vb discord status`. Nếu chỉ cần th
 
 **Nâng cấp từ Vibestore 1.0.0** — Sao lưu dữ liệu, tắt máy chủ và gỡ JAR cũ. Giữ thư mục `plugins/Vibestore/` để PluginNap chuyển dữ liệu khi khởi động. Cần thay JAR thủ công vì hai bản cùng phiên bản. Trên mạng proxy, thay cả JAR ở máy nhận nạp và JAR tương ứng ở proxy.
 
-Chọn một JAR trong [PluginNap 1.0.0 Preview 2](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0-preview.2) theo nền tảng.
+Chọn một JAR trong [PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) theo nền tảng.
 
 | Nền tảng | Tải JAR | Nơi cài | Kiểm thử |
 | --- | --- | --- | --- |
-| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.0.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.2/PluginNap-1.0.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
-| Velocity | [`PluginNap-1.0.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.2/PluginNap-1.0.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
-| BungeeCord | [`PluginNap-1.0.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0-preview.2/PluginNap-1.0.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
+| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.0.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
+| Velocity | [`PluginNap-1.0.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
+| BungeeCord | [`PluginNap-1.0.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.0.0/PluginNap-1.0.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
 
 **Cả ba JAR phát hành cùng phiên bản và cùng tag.** Mỗi JAR đi kèm SHA-256 và chữ ký riêng trong phần **Assets**.
 
