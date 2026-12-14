@@ -23,7 +23,7 @@ Tài liệu này dùng để dựng trang giới thiệu và trang tải ở b�
 | Discord | Webhook tùy chỉnh. Bot Discord riêng, liên kết tài khoản và đồng bộ quyền cần cấu hình dịch vụ quản trị. |
 | Proxy | Bản riêng cho Velocity và BungeeCord. Gõ `/napthe` để chuyển tới máy nạp đã chọn. |
 
-**Nút tải** — [PluginNap 1.0.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.0.0) · [Tất cả bản phát hành](https://github.com/Vibestore-vn/Vibestore-Releases/releases)
+**Nút tải** — [Bản mới nhất](https://github.com/Vibestore-vn/Vibestore-Releases/releases/latest) · [Tất cả bản phát hành](https://github.com/Vibestore-vn/Vibestore-Releases/releases)
 
 **Nút hỗ trợ** — [Báo lỗi hoặc góp ý](https://github.com/Vibestore-vn/Vibestore-Releases/issues/new/choose)
 
@@ -45,7 +45,7 @@ Trang giới thiệu và trang tải chỉ cần dữ liệu phát hành công k
 - Với `GET /api/v1/minecraft/plugin/latest`, trả bản ổn định **PluginNap** dưới dạng `{"data":{"version":"X.Y.Z","url":"<trang-tag-GitHub>","publishedAt":"<ISO timestamp hoặc null>"}}`. Trả `{"data":null}` khi chưa có bản phát hành. URL phải thuộc kho phát hành đã nêu ở trên.
 - Di chuyển thông tin ghép nối, cấu hình và webhook qua quy trình quản trị của backend. Giữ token, khóa ký và khóa cổng thanh toán trong kho bí mật của hệ thống triển khai. Xác nhận cả cài mới và máy chủ đã ghép trên môi trường thử trước khi chuyển DNS hoặc webhook.
 
-## Lệnh bot Discord trong PluginNap 1.0.0
+## Lệnh bot Discord
 
 - `/server`, `/tps`, `/motd`, `/slots` xem tình trạng máy chủ. `/ping` và `/uptime` xem độ trễ Discord và thời gian phiên bot.
 - `/players [page]` phân trang danh sách đang online. `/player` tìm một người chơi. Người chơi ẩn được loại khỏi danh sách.
