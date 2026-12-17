@@ -5,12 +5,12 @@ Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.v
 
 Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng phát hành PluginNap bắt đầu từ **1.0.0**.
 
-[Tải PluginNap 1.1.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.1.0) ·
+[Tải PluginNap 1.2.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.2.0) ·
 [Chọn JAR theo nền tảng](#chọn-jar-theo-nền-tảng) ·
 [Thiết lập lần đầu](#thiết-lập-lần-đầu) ·
 [Báo lỗi hoặc góp ý](#báo-lỗi-hoặc-góp-ý)
 
-**PluginNap 1.1.0** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Chuyển khoản của từng máy chủ. Gói bot Discord đang chờ mở bán.
+**PluginNap 1.2.0** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Chuyển khoản của từng máy chủ. Gói bot Discord đang chờ mở bán.
 
 ## Tính năng
 
@@ -18,11 +18,11 @@ Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng ph
 | --- | --- |
 | **Nạp thẻ cào** | `/napthe` mở màn hình nạp. Hỗ trợ Viettel, Vinaphone, Mobifone, Garena, Zing và Vcoin. Chủ máy chọn mệnh giá, nhà mạng và có thể dùng VibeStore Shop API với khóa CARD. Chế độ sandbox dành cho cổng thẻ hỗ trợ thử nghiệm. |
 | **Nạp chuyển khoản** | `/napbank gui` hoặc `/napbank <số tiền>` tạo mã QR qua SePay, ThueAPIBank hoặc PayOS. `/napbank clear` huỷ đơn đang chờ. PayOS cần tên miền đã xác minh và cấu hình webhook trên VibeStore. |
-| **Màn hình Nạp tiền và gói nạp** (từ 1.1.0) | `/nap` mở một màn hình chung: khuyến mãi đang chạy, nút Thẻ cào, Ngân hàng (thành **Lệnh đang chờ** khi có đơn chưa trả), Gói nạp và Top nạp. **Gói nạp**: người chơi mua gói giá cố định bằng chuyển khoản hoặc thẻ cào, trả đúng giá thì nhận ngay phần thưởng. Có thể để thẻ cào hoặc chuyển khoản chỉ dùng để mua gói. Trả thiếu, thừa hoặc sai mệnh giá thì đơn chờ quản trị viên duyệt bằng `/vb duyet`. |
+| **Màn hình Nạp tiền và gói nạp** (từ 1.1.0) | `/nap` mở một màn hình chung: khuyến mãi đang chạy, nút Thẻ cào, Ngân hàng (thành **Lệnh đang chờ** khi có đơn chưa trả), Gói nạp và Top nạp. **Gói nạp**: người chơi mua gói giá cố định bằng chuyển khoản hoặc thẻ cào, trả đúng giá thì nhận ngay phần thưởng. Có thể để thẻ cào hoặc chuyển khoản chỉ dùng để mua gói. Trả thiếu, thừa hoặc sai mệnh giá thì đơn chờ quản trị viên duyệt bằng `/vb duyet`, hoặc từ 1.2.0 duyệt ngay trên web. |
 | **GUI cho Java và Bedrock** | Menu rương cho máy chủ cũ. Java Dialog trên Paper 1.21.7+ với client Java 1.21.6+, Bedrock Form qua Geyser/Floodgate. Chủ máy chỉnh chữ và bố cục, hoặc dùng menu DeluxeMenus. |
 | **Phần thưởng và khuyến mãi** | Tỷ lệ nạp riêng theo thẻ và chuyển khoản, thưởng theo số tiền, nạp lần đầu, mốc tích luỹ, khuyến mãi theo ngày/giờ. Từ 1.1.0: mốc nạp theo ngày, tuần, tháng, năm hoặc một dịp; thanh trên đầu màn hình báo khuyến mãi đang chạy và đơn chuyển khoản đang chờ (Minecraft 1.9 trở lên); plugin báo lệnh thưởng mà máy chủ không có ở console, `/vb status` và trên web. |
 | **Thoát game giữa lúc nạp** (từ 1.1.0) | Thẻ đã gửi vẫn được kiểm tra. Kết quả có trong lúc người chơi vắng mặt (thẻ, chuyển khoản, đơn hết hạn hay đã huỷ) hiện lại khi họ vào game. Đơn chuyển khoản chưa trả được nhắc lại kèm bản đồ QR mới và nút huỷ; bản đồ QR của đơn đã xong bị thu lại. |
-| **Lịch sử, bảng top và điểm nạp** | `/lichsu` xem lịch sử cá nhân. `/topnap` xem ngày, tuần, tháng, năm hoặc toàn thời gian. Quản trị tra cứu bằng `/vb lichsu`, xuất CSV bằng `/vb xuat`, đặt điểm nạp hoặc bảng top trong thế giới. Có PlaceholderAPI cho scoreboard và hologram. |
+| **Lịch sử, bảng top và điểm nạp** | `/lichsu` xem lịch sử cá nhân. Từ 1.2.0, chủ máy xem toàn bộ lịch sử nạp (thẻ, chuyển khoản, gói nạp) trên web. `/topnap` xem ngày, tuần, tháng, năm hoặc toàn thời gian. Quản trị tra cứu bằng `/vb lichsu`, xuất CSV bằng `/vb xuat`, đặt điểm nạp hoặc bảng top trong thế giới. Có PlaceholderAPI cho scoreboard và hologram. |
 | **Lưu dữ liệu** | SQLite mặc định cho một máy. MySQL/MariaDB để chia sẻ lịch sử, tổng nạp và bảng top giữa nhiều máy. Một giao dịch đã xử lý chỉ được phát thưởng một lần. |
 | **Thông báo Discord** | Webhook gửi thông báo giao dịch, có thể chọn sự kiện và tùy chỉnh embed. Có tùy chọn [bot Discord riêng](#bot-discord-riêng). |
 | **Cấu hình và cập nhật** | `/vb status` xem trạng thái, `/vb reload` đọc lại cấu hình, `/vb connect` ghép máy chủ với vibestore.vn để xem trạng thái và quản lý cài đặt. Plugin tự bổ sung trường cấu hình còn thiếu và kiểm chữ ký trước khi đặt sẵn bản cập nhật. |
@@ -34,6 +34,8 @@ Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng ph
 - Ở **Cơ sở dữ liệu**, gửi cấu hình SQL đến plugin qua gói mã hóa. Sao lưu trước, chờ plugin xác nhận rồi khởi động lại. Giữ riêng `storage-web.yml` như `secrets.yml`. Cấu hình web ưu tiên hơn cấu hình thủ công. Máy đang dùng SQL cần giữ nguyên mã máy chủ và không đổi về SQLite trên web.
 - **Sửa cài đặt không cần đăng nhập** (từ 1.0.5). Quản trị viên có quyền `vibestore.ebot.admin` gõ `/vb web` trong game, hoặc `vb web` ở console, rồi mở liên kết trong 2 phút. Liên kết chỉ dùng được một lần và mở phiên 15 phút để sửa cài đặt của đúng máy đó. Phiên này không xem được khóa thanh toán, token bot, gói, cơ sở dữ liệu và không gỡ kết nối được. Trang ghi tên nhân vật tạo liên kết, hoặc `Console`. Máy chưa `/vb connect` cũng dùng được; khi chủ máy ghép sau đó, cài đặt được giữ. Console không in liên kết vào log: liên kết hiện trên cửa sổ console, hoặc nằm trong một tệp tạm tự xoá mà console chỉ đường dẫn tới.
 - Từ 1.1.0, mục **Phần thưởng** có **Gói nạp** (tên, mô tả, giá chuyển khoản, giá thẻ, phần thưởng nhận được) và **Mốc nạp** theo ngày, tuần, tháng, năm hoặc trong một khoảng thời gian; đầu mục báo các lệnh thưởng máy chủ không có. Mục **Giao diện nạp** bật hoặc tắt thanh khuyến mãi và thanh đơn chuyển khoản trên đầu màn hình. Máy dùng bản cũ hơn chỉ thấy lời nhắc cập nhật.
+- Từ 1.2.0, mục **Lịch sử nạp** hiện mọi lần nạp (thẻ cào, SePay, ThueAPIBank, PayOS, gói nạp) kèm lọc theo người chơi, ngày, cách nạp, trạng thái và tổng tiền. Lần đầu chạy 1.2.0, plugin gửi thêm lịch sử 30 ngày gần nhất. Plugin không bao giờ gửi serial hay mã thẻ. Đơn gói chờ duyệt hiện ở mục **Phần thưởng**, có nút **Giao gói** và **Huỷ** như `/vb duyet`.
+- Khi VibeStore tạm ngừng nhận nạp của một máy chủ (ví dụ đang kiểm tra gian lận), người chơi thấy câu "Máy chủ tạm ngừng nhận nạp."; đơn đang dở vẫn được xử lý. Lý do hiện trong `/vb status` và trên trang Minecraft của chủ máy.
 - Người chơi xem trạng thái máy chủ tại [trang thành viên](https://vibestore.vn/minecraft/member), không cần tài khoản VibeStore. Người chơi gõ `/vbweb` rồi xác nhận trong 5 phút. Dùng `/vbweb unlink` để gỡ. Khi thoát game hoặc mất quyền, báo cáo kế tiếp thu hồi quyền xem. Gõ `/vbweb check` để xem quyền và trạng thái chia sẻ. Từ 1.0.5, quyền `vibestore.web.view` được cấp sẵn cho mọi người chơi và không cần AuthMe, Vault hay plugin quyền. `online-mode` bật hay tắt đều như nhau, kể cả máy con sau proxy. Muốn tắt thì đặt quyền này về `false` bằng plugin quyền.
 
 ## Bot Discord riêng
@@ -60,13 +62,13 @@ Kiểm tra bot trong Minecraft bằng `/vb discord status`. Nếu chỉ cần th
 
 **Nâng cấp từ Vibestore 1.0.0** — Sao lưu dữ liệu, tắt máy chủ và gỡ JAR cũ. Giữ thư mục `plugins/Vibestore/` để PluginNap chuyển dữ liệu khi khởi động. Thay JAR thủ công khi đổi tên plugin. Trên mạng proxy, thay cả JAR ở máy nhận nạp và JAR tương ứng ở proxy.
 
-Chọn một JAR trong [PluginNap 1.1.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.1.0) theo nền tảng.
+Chọn một JAR trong [PluginNap 1.2.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.2.0) theo nền tảng.
 
 | Nền tảng | Tải JAR | Nơi cài | Kiểm thử |
 | --- | --- | --- | --- |
-| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.1.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.1.0/PluginNap-1.1.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
-| Velocity | [`PluginNap-1.1.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.1.0/PluginNap-1.1.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
-| BungeeCord | [`PluginNap-1.1.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.1.0/PluginNap-1.1.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
+| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.2.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.2.0/PluginNap-1.2.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Smoke trên Paper 1.8.8–26.x và Folia. |
+| Velocity | [`PluginNap-1.2.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.2.0/PluginNap-1.2.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
+| BungeeCord | [`PluginNap-1.2.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.2.0/PluginNap-1.2.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
 
 **Cả ba JAR phát hành cùng phiên bản và cùng tag.** Mỗi JAR đi kèm SHA-256 và chữ ký riêng trong phần **Assets**.
 
@@ -95,6 +97,7 @@ Chọn một JAR trong [PluginNap 1.1.0](https://github.com/Vibestore-vn/Vibesto
 - **Cập nhật Bukkit.** Sao lưu thư mục `plugins/PluginNap/` và dữ liệu. Gõ `/vb capnhat`, đợi plugin báo đã tải sẵn rồi khởi động lại máy chủ. Máy dùng SQLite và chưa tắt tự cập nhật sẽ tự tải sẵn bản mới. Nhiều máy dùng chung MySQL hoặc MariaDB thì gõ lệnh trên từng máy rồi khởi động lại tất cả cùng lúc.
   Cách khác là tắt máy, thay JAR cũ bằng JAR mới rồi khởi động. Xem phiên bản bằng `/vb status`. Từ 1.0.3, khi tắt máy chủ, tệp JAR mang tên phiên bản cũ (ví dụ `PluginNap-1.0.0 (1).jar`) tự đổi thành `PluginNap-<phiên bản>.jar`. Từ 1.0.4, đặt `auto-restart: true` trong mục `vibestore` của `config.yml` để plugin tự khởi động lại máy chủ lúc vắng người khi đã tải sẵn bản mới. Chỉ bật khi máy chủ tự bật lại sau khi tắt.
   Lên 1.1.0, plugin đổi cấu trúc `pluginnap.db` cho mốc nạp theo kỳ: muốn quay về 1.0.6 thì phải dùng bản sao lưu dữ liệu từ trước khi cập nhật.
+  Từ 1.2.0 về 1.1.0 thì chỉ cần thay JAR, không cần bản sao lưu. Bản 1.1.0 có lỗi `/nap` mở menu rương thay cho màn hình Nạp tiền; 1.2.0 đã sửa.
 - **Cài proxy.** Cài JAR đúng nền tảng vào proxy. Chọn một máy nạp chạy PluginNap Bukkit, rồi đặt
   `payment-server=<tên máy nạp>` trong `plugins/vibestore/config.properties` trên Velocity hoặc
   `plugins/PluginNap/config.properties` trên BungeeCord. Khởi động lại proxy. Người chơi ở máy khác gõ `/napthe`,
