@@ -5,12 +5,12 @@ Chủ máy chủ có thể kết nối [VibeStore Minecraft](https://vibestore.v
 
 Tác giả **[sang0023](http://discord.com/users/920508073423028274)**. Dòng phát hành PluginNap bắt đầu từ **1.0.0**.
 
-[Tải PluginNap 1.5.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.5.0) ·
+[Tải PluginNap 1.5.1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.5.1) ·
 [Chọn JAR theo nền tảng](#chọn-jar-theo-nền-tảng) ·
 [Thiết lập lần đầu](#thiết-lập-lần-đầu) ·
 [Báo lỗi hoặc góp ý](#báo-lỗi-hoặc-góp-ý)
 
-**PluginNap 1.5.0** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Chuyển khoản của từng máy chủ: chỉ cần khóa kênh PayOS. Các gói Premium: [vibestore.vn/minecraft/premium](https://vibestore.vn/minecraft/premium).
+**PluginNap 1.5.1** là bản phát hành chính thức. Dùng `/vb connect` để ghép máy chủ với [VibeStore](https://vibestore.vn/minecraft). Thiết lập PayOS trong mục Chuyển khoản của từng máy chủ: chỉ cần khóa kênh PayOS. Các gói Premium: [vibestore.vn/minecraft/premium](https://vibestore.vn/minecraft/premium).
 
 ## Tính năng
 
@@ -73,13 +73,13 @@ Kiểm tra bot trong Minecraft bằng `/vb discord status`. Nếu chỉ cần th
 
 **Nâng cấp từ Vibestore 1.0.0** — Sao lưu dữ liệu, tắt máy chủ và gỡ JAR cũ. Giữ thư mục `plugins/Vibestore/` để PluginNap chuyển dữ liệu khi khởi động. Thay JAR thủ công khi đổi tên plugin. Trên mạng proxy, thay cả JAR ở máy nhận nạp và JAR tương ứng ở proxy.
 
-Chọn một JAR trong [PluginNap 1.5.0](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.5.0) theo nền tảng.
+Chọn một JAR trong [PluginNap 1.5.1](https://github.com/Vibestore-vn/Vibestore-Releases/releases/tag/v1.5.1) theo nền tảng.
 
 | Nền tảng | Tải JAR | Nơi cài | Kiểm thử |
 | --- | --- | --- | --- |
-| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.5.0.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.0/PluginNap-1.5.0.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Bản 1.5.0 thử trên 17 máy chủ thật từ 1.8.8 tới 26.3 (CraftBukkit, Spigot, Paper, Purpur, Folia, Gale, Pufferfish, Leaf, Leaves). Bản 1.4.0 đã thử từng bản Paper 1.8.8–26.4.1 và Folia. |
-| Velocity | [`PluginNap-1.5.0-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.0/PluginNap-1.5.0-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
-| BungeeCord | [`PluginNap-1.5.0-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.0/PluginNap-1.5.0-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
+| CraftBukkit / Spigot / Paper / Folia | [`PluginNap-1.5.1.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.1/PluginNap-1.5.1.jar) | `plugins/` của máy chủ Minecraft chạy PluginNap. | Bản 1.5.0 thử trên 17 máy chủ thật từ 1.8.8 tới 26.3 (CraftBukkit, Spigot, Paper, Purpur, Folia, Gale, Pufferfish, Leaf, Leaves). Bản 1.4.0 đã thử từng bản Paper 1.8.8–26.4.1 và Folia. |
+| Velocity | [`PluginNap-1.5.1-velocity.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.1/PluginNap-1.5.1-velocity.jar) | `plugins/` của proxy Velocity. Máy nạp cài JAR Bukkit. | Bản thử đạt trên Velocity 4.3.1 #45, Java 25. |
+| BungeeCord | [`PluginNap-1.5.1-bungeecord.jar`](https://github.com/Vibestore-vn/Vibestore-Releases/releases/download/v1.5.1/PluginNap-1.5.1-bungeecord.jar) | `plugins/` của proxy BungeeCord. Máy nạp cài JAR Bukkit. | Bản thử đạt trên BungeeCord #2117, Java 21. |
 
 **Cả ba JAR phát hành cùng phiên bản và cùng tag.** Mỗi JAR đi kèm SHA-256 và chữ ký riêng trong phần **Assets**.
 
@@ -167,7 +167,7 @@ Có hiệu lực ngay, giữ qua khởi động lại, không sửa `config.yml`
 - **Cập nhật Bukkit.** Sao lưu thư mục `plugins/PluginNap/` và dữ liệu. Gõ `/vb capnhat`, đợi plugin báo đã tải sẵn rồi khởi động lại máy chủ. Máy dùng SQLite và chưa tắt tự cập nhật sẽ tự tải sẵn bản mới. Nhiều máy dùng chung MySQL hoặc MariaDB thì gõ lệnh trên từng máy rồi khởi động lại tất cả cùng lúc.
   Cách khác là tắt máy, thay JAR cũ bằng JAR mới rồi khởi động. Xem phiên bản bằng `/vb status`. Từ 1.0.3, khi tắt máy chủ, tệp JAR mang tên phiên bản cũ (ví dụ `PluginNap-1.0.0 (1).jar`) tự đổi thành `PluginNap-<phiên bản>.jar`. Từ 1.0.4, đặt `auto-restart: true` trong mục `vibestore` của `config.yml` để plugin tự khởi động lại máy chủ lúc vắng người khi đã tải sẵn bản mới. Chỉ bật khi máy chủ tự bật lại sau khi tắt.
   Lên 1.1.0, plugin đổi cấu trúc `pluginnap.db` cho mốc nạp theo kỳ: muốn quay về 1.0.6 thì phải dùng bản sao lưu dữ liệu từ trước khi cập nhật.
-  Từ 1.5.0 về 1.4.1, hay từ 1.4.1 về 1.4.0, chỉ cần thay JAR; xoá JAR PluginNap trong `plugins/update/` (nếu có) trước khi thay và nên làm khi không còn thẻ, đơn đang chờ. Bản 1.4.1 không có `/vb tatnap`, nên phần nạp đang tắt bằng lệnh này sẽ mở lại.
+  Từ 1.5.1 về 1.5.0, từ 1.5.0 về 1.4.1, hay từ 1.4.1 về 1.4.0, chỉ cần thay JAR; xoá JAR PluginNap trong `plugins/update/` (nếu có) trước khi thay và nên làm khi không còn thẻ, đơn đang chờ. Bản 1.4.1 không có `/vb tatnap`, nên phần nạp đang tắt bằng lệnh này sẽ mở lại.
   Từ 1.4.0 về 1.3.1 chỉ cần thay JAR; bản 1.3.1 không khoá người nhập sai thẻ, tính đủ mệnh giá thật cho thẻ sai mệnh giá và không hỏi tiếp thẻ card2k còn chờ lúc đổi bản.
   Từ 1.3.1 về 1.3.0, hay từ 1.3.0 về 1.2.0, chỉ cần thay JAR.
   Từ 1.2.0 về 1.1.0 thì chỉ cần thay JAR, không cần bản sao lưu. Bản 1.1.0 có lỗi `/nap` mở menu rương thay cho màn hình Nạp tiền; 1.2.0 đã sửa.
